@@ -4,6 +4,7 @@ import React, { useEffect, useState, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { getSupabase, mapSupabaseUserToProfile, syncUserProfileToSupabase, isPlatformAdminEmail } from '@/lib/supabase';
 import { verifyLicenseKey } from '@/lib/stripe-checkout';
+import { saveFirstTouchSource } from '@/lib/first-touch';
 import { isFounderGrantExpiry } from '@/lib/subscription-utils';
 import { Loader2 } from 'lucide-react';
 import Link from 'next/link';
@@ -41,6 +42,9 @@ function CallbackHandler() {
       try {
         const profile = mapSupabaseUserToProfile(user);
         const finalProfile = mergeWithExistingSession(profile);
+
+        // Analytics only: remember where a new account came from; never blocks sign-in
+        if (user?.id) void saveFirstTouchSource(user.id);
 
         setStatus('success');
         setMessage(`Welcome, @${finalProfile.name || 'User'}! Redirecting to dashboard...`);
