@@ -45,7 +45,7 @@ export default async function RulePageView({ params }: { params: Promise<{ slug:
         <p className="mt-2 text-zinc-300 leading-relaxed">{r.fix}</p>
 
         <div className="mt-12 flex flex-wrap gap-3">
-          <Link href="/" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">Scan my repo free</Link>
+          <Link href="/#hero-repo-input" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">Scan my repo free</Link>
           <Link href={`/checks/${r.category}`} className="inline-flex items-center min-h-11 px-5 rounded-lg border border-white/15 text-sm text-zinc-200 hover:border-white/30">See the whole category</Link>
         </div>
 

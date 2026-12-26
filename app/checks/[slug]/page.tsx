@@ -68,7 +68,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         )}
 
         <div className="mt-12 flex flex-wrap gap-3">
-          <Link href="/#pricing" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">Scan a repository</Link>
+          <Link href="/#hero-repo-input" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">Scan my repo free</Link>
           {c.slug === 'looks-unfinished' && (
             <Link href="/site-check" className="inline-flex items-center min-h-11 px-5 rounded-lg border border-white/15 text-sm text-zinc-200 hover:border-white/30">Check a live page for free</Link>
           )}

@@ -129,7 +129,7 @@ export const SaasHero: React.FC<SaasHeroProps> = ({ onOpenDashboard }) => {
                     value={repoInput}
                     onChange={(e) => setRepoInput(e.target.value)}
                     placeholder="owner/repository or public git URL"
-                    className="w-full bg-transparent text-sm font-mono text-[#EDEDED] placeholder-zinc-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70 rounded px-1"
+                    className="scroll-mt-40 w-full bg-transparent text-sm font-mono text-[#EDEDED] placeholder-zinc-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70 rounded px-1"
                     aria-label="GitHub Repository to Scan"
                   />
                 </div>
