@@ -58,10 +58,10 @@ export function ScanCta() {
     <section className="space-y-3 border-t border-white/10 pt-6">
       <h2 className="text-xl font-semibold text-white">Check your own repo</h2>
       <p className="text-zinc-300">
-        Public repositories scan free. Paste a GitHub URL on the dashboard and every finding comes with the file, the line and a fix.
+        Public repositories scan free, with no account. Paste a GitHub URL and see what comes up. A free account shows the full report.
       </p>
       <Link
-        href="/dashboard"
+        href="/#hero-repo-input"
         className="inline-block bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm px-4 py-2 rounded-lg no-underline"
       >
         Scan a repository free
