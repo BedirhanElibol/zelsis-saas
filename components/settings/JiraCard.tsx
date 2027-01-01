@@ -81,7 +81,7 @@ export function JiraCard() {
         <p className="text-xs text-zinc-400 leading-relaxed flex items-start gap-2">
           <span>
             Open a Jira issue from any finding with one click. Included in Zelsis Pro and Team.{' '}
-            <a href="/#pricing" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">See plans</a>
+            <a href="/scanner#pricing" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">See plans</a>
           </span>
         </p>
       ) : (

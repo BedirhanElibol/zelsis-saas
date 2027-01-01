@@ -318,7 +318,7 @@ function DashboardContent() {
               </button>
             </div>
             <button
-              onClick={() => router.push('/')}
+              onClick={() => router.push('/scanner')}
               className="mt-4 text-xs text-[#A1A1AA] hover:text-white transition-colors"
             >
               Back to homepage
@@ -417,7 +417,7 @@ function DashboardContent() {
       selectedProject={safeSelectedProject}
       onSelectProject={handleSelectProject}
       onTriggerScan={handleTriggerScan}
-      onNavigateLanding={() => router.push('/')}
+      onNavigateLanding={() => router.push('/scanner')}
       onAddNewProject={handleAddNewProject}
       user={user}
       onOpenAuth={(mode) => {
@@ -662,7 +662,7 @@ function DashboardContent() {
                     setUser(null);
                     setProjects([MOCK_PROJECTS[0]]);
                     setSelectedProject(MOCK_PROJECTS[0]);
-                    router.push('/');
+                    router.push('/scanner');
                   }}
                 />
               </ComponentErrorBoundary>

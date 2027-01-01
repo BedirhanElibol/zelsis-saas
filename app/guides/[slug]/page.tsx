@@ -118,7 +118,7 @@ export default async function AlternativePage({ params }: { params: Promise<{ sl
         <p className="text-zinc-300">
           Only rules that have caught a documented flaw, or were reviewed as true positives, can fail the check. Everything
           else shows up as a warning, so the gate stays quiet enough that nobody turns it off. The{' '}
-          <Link href="/#benchmark" className={LINK}>
+          <Link href="/scanner#benchmark" className={LINK}>
             benchmark
           </Link>{' '}
           is published with what we miss.

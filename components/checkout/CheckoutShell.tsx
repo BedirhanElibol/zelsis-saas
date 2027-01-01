@@ -17,11 +17,11 @@ export function CheckoutShell({ user, onOpenAuth, children }: CheckoutShellProps
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] flex flex-col">
       <header className="h-16 px-4 sm:px-6 border-b border-white/10 flex items-center justify-between gap-3">
         <div className="flex items-center gap-4 min-w-0">
-          <Link href="/" aria-label="Zelsis home" className="shrink-0">
+          <Link href="/scanner" aria-label="Zelsis home" className="shrink-0">
             <ZelsisLogo size="sm" />
           </Link>
           <Link
-            href="/#pricing"
+            href="/scanner#pricing"
             className="hidden sm:inline-flex items-center gap-1.5 text-sm text-zinc-400 hover:text-white transition-colors min-h-11"
           >
             Back to pricing

@@ -21,7 +21,7 @@ export default function ChangelogPage() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] px-4 py-12 sm:py-16 font-sans">
       <div className="max-w-3xl mx-auto">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors">
+        <Link href="/scanner" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors">
           Back to Home
         </Link>
         <h1 className="text-3xl sm:text-4xl font-bold text-white mt-8">Changelog</h1>
@@ -51,7 +51,7 @@ export default function ChangelogPage() {
 
         <div className="mt-16 p-5 rounded-xl border border-white/10 bg-[#141414] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <p className="text-sm text-zinc-300">See what the current rules find in your code.</p>
-          <Link href="/?ref=changelog" className="inline-flex items-center justify-center px-4 min-h-11 rounded-lg bg-emerald-500 text-black text-sm font-bold hover:bg-emerald-400 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
+          <Link href="/scanner?ref=changelog" className="inline-flex items-center justify-center px-4 min-h-11 rounded-lg bg-emerald-500 text-black text-sm font-bold hover:bg-emerald-400 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
             Scan a repository
           </Link>
         </div>

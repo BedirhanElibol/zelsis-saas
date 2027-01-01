@@ -90,7 +90,7 @@ function CheckoutPageContent() {
         initialSuccess={isSuccess}
         checkoutId={checkoutId}
         reason={reason}
-        onBackToPricing={() => router.push('/#pricing')}
+        onBackToPricing={() => router.push('/scanner#pricing')}
         user={user}
         onOpenAuth={(mode) => {
           setAuthInitialMode(mode || 'signup');

@@ -281,7 +281,7 @@ function CallbackHandler() {
             Return to Dashboard
           </Link>
           <Link
-            href="/"
+            href="/scanner"
             className="inline-block text-xs text-neutral-500 hover:text-neutral-400 underline underline-offset-4"
           >
             Go to Homepage

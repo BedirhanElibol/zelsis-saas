@@ -13,7 +13,7 @@ export default function TutorialPage() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] font-sans px-4 sm:px-6 lg:px-10 py-10 sm:py-14">
       <div className="max-w-7xl mx-auto">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
+        <Link href="/scanner" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
           Back to Home
         </Link>
         <p className="mt-8 text-xs uppercase tracking-widest text-emerald-400">Tutorial · 3 minutes</p>
@@ -27,7 +27,7 @@ export default function TutorialPage() {
           <TutorialPlayer />
         </div>
         <div className="mt-10 flex flex-wrap gap-3">
-          <Link href="/#pricing" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">
+          <Link href="/scanner#pricing" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">
             Scan your repository
           </Link>
           <Link href="/docs" className="inline-flex items-center min-h-11 px-5 rounded-lg border border-white/15 text-sm text-zinc-200 hover:border-white/30">

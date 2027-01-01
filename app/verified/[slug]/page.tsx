@@ -55,7 +55,7 @@ function CheckYourOwn() {
         <p className="font-semibold text-white">Want a page like this for your app?</p>
         <p className="text-sm text-zinc-400">Zelsis checks every pull request for leaked keys, broken access control and logic bugs.</p>
       </div>
-      <Link href="/?ref=trust-page" className="inline-flex items-center justify-center gap-2 px-4 min-h-11 rounded-lg bg-emerald-500 text-black text-sm font-bold hover:bg-emerald-400 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
+      <Link href="/scanner?ref=trust-page" className="inline-flex items-center justify-center gap-2 px-4 min-h-11 rounded-lg bg-emerald-500 text-black text-sm font-bold hover:bg-emerald-400 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
         Check your app
       </Link>
     </div>

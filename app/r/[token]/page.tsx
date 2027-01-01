@@ -50,7 +50,7 @@ function ScanYourOwn() {
         <p className="font-semibold text-white">Check your own app</p>
         <p className="text-sm text-zinc-400">Zelsis finds leaked keys, broken auth and logic bugs before they ship. Free plan, no credit card.</p>
       </div>
-      <Link href="/?ref=shared-report" className="inline-flex items-center justify-center gap-2 px-4 min-h-11 rounded-lg bg-emerald-500 text-black text-sm font-bold hover:bg-emerald-400 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
+      <Link href="/scanner?ref=shared-report" className="inline-flex items-center justify-center gap-2 px-4 min-h-11 rounded-lg bg-emerald-500 text-black text-sm font-bold hover:bg-emerald-400 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
         Scan a repository
       </Link>
     </div>

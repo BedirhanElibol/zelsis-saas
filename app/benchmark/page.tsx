@@ -12,7 +12,7 @@ export default function BenchmarkPage() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-10">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
+        <Link href="/scanner" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
           Back to Home
         </Link>
       </div>

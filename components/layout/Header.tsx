@@ -167,7 +167,7 @@ export const Header: React.FC<HeaderProps> = ({
             </button>
           )}
 
-          <a href="/" className="flex items-center group shrink-0" aria-label="Zelsis Home">
+          <a href="/scanner" className="flex items-center group shrink-0" aria-label="Zelsis Home">
             <ZelsisLogo size="sm" showWordmark={false} />
           </a>
 

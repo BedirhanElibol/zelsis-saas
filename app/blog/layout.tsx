@@ -7,7 +7,7 @@ export default function BlogLayout({ children }: { children: React.ReactNode }) 
     <div className="min-h-screen bg-[#0A0A0A] text-zinc-300">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
         <header className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
-          <Link href="/" className="flex items-center" aria-label="Zelsis home">
+          <Link href="/scanner" className="flex items-center" aria-label="Zelsis home">
             <ZelsisLogo size="sm" />
           </Link>
           <nav className="flex flex-wrap items-center gap-2 text-xs font-mono" aria-label="Blog navigation">

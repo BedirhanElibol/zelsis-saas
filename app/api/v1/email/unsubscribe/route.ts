@@ -32,7 +32,7 @@ const page = (title: string, body: string, status: number) =>
     `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title></head>` +
       `<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0A0A0A;color:#EDEDED;font-family:-apple-system,Segoe UI,Roboto,sans-serif;padding:16px">` +
       `<main style="max-width:420px;text-align:center"><h1 style="font-size:20px">${title}</h1><p style="color:#A1A1AA;font-size:14px">${body}</p>` +
-      `<p><a href="/" style="color:#34D399">Back to Zelsis</a></p></main></body></html>`,
+      `<p><a href="/scanner" style="color:#34D399">Back to Zelsis</a></p></main></body></html>`,
     { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } }
   );
 

@@ -78,7 +78,7 @@ export function SiteCheckForm() {
           </ul>
           <p className="mt-6 text-sm text-zinc-300">
             This checks one page from the outside. Zelsis also reads your code on every pull request for the bugs users hit after they sign up.{' '}
-            <a href="/#pricing" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-4">Check a repository</a>
+            <a href="/scanner#pricing" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-4">Check a repository</a>
           </p>
         </div>
       )}

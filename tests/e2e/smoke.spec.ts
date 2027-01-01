@@ -1,17 +1,17 @@
 import { expect, test } from '@playwright/test';
 
 test.describe('public pages', () => {
-  test('landing page renders without runtime errors', async ({ page }) => {
+  for (const home of ['/', '/tr', '/scanner']) test(`${home} renders without runtime errors`, async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', (err) => errors.push(err.message));
 
-    const res = await page.goto('/');
+    const res = await page.goto(home);
     expect(res?.status()).toBe(200);
     await expect(page.locator('h1').first()).toBeVisible();
     expect(errors).toEqual([]);
   });
 
-  for (const path of ['/privacy', '/terms', '/refund', '/cookies']) {
+  for (const path of ['/privacy', '/privacy/game', '/terms', '/refund', '/cookies']) {
     test(`${path} is reachable`, async ({ page }) => {
       const res = await page.goto(path);
       expect(res?.status()).toBe(200);
