@@ -5,7 +5,7 @@ export { GAME_LANGS, gamePath, type GameLang } from './game-paths';
 // Copy of the game pages in the six languages the game ships in. The store listings use the same texts.
 export type GameCopy = {
   play: string; close: string; owner: string; unread: string; lock: string[];
-  name: string; soon: string; phones: string; free: string; first: string; board: string; privacy: string;
+  name: string; soon: string; phones: string; free: string; board: string; privacy: string;
   scanner: string; langs: string; title: string; headline: string; how: string; narrator: string;
   phoneList: { name: string; text: string }[]; price: string; content: string; captions: string[];
 };
@@ -21,7 +21,6 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "soon": "Coming soon to Google Play and the App Store",
     "phones": "Four phones",
     "free": "Free from start to finish",
-    "first": "First chapter free",
     "board": "How you find out",
     "privacy": "Privacy policy",
     "scanner": "Looking for the Zelsis code scanner?",
@@ -48,7 +47,7 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
         "text": "A passenger left it on your back seat. At night he went into empty buildings and recorded the silence."
       }
     ],
-    "price": "Kelsey’s story is free from start to finish. Every other story opens with a free first chapter, and the rest is a single purchase that stays yours. No ads, no account, and you can play without a connection.",
+    "price": "All four stories are free from start to finish. Now and then a short ad plays after a chapter ends. No account, and you can play without a connection.",
     "content": "The stories deal with death, stalking and violence. Nothing graphic is shown.",
     "captions": [
       "Her phone spent ten years inside a wall",
@@ -69,7 +68,6 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "soon": "Yakında Google Play ve App Store’da",
     "phones": "Dört telefon",
     "free": "Baştan sona ücretsiz",
-    "first": "İlk bölüm ücretsiz",
     "board": "Nasıl bulacaksın",
     "privacy": "Gizlilik politikası",
     "scanner": "Zelsis kod tarayıcısını mı arıyorsun?",
@@ -96,7 +94,7 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
         "text": "Bir yolcun arka koltukta unuttu. Geceleri boş binalara girip sessizliği kaydediyordu."
       }
     ],
-    "price": "Kelsey’nin hikâyesi baştan sona ücretsiz. Öbür hikâyelerin ilk bölümü ücretsiz, kalanını bir kez alırsın ve hep sende kalır. Reklam yok, hesap açmak yok, internetsiz de oynanır.",
+    "price": "Dört hikâye de baştan sona ücretsiz. Arada, bölüm bitince kısa bir reklam çıkar. Hesap açmak yok, internetsiz de oynanır.",
     "content": "Hikâyelerde ölüm, takip edilme ve şiddet konusu geçer. Kanlı görüntü yoktur.",
     "captions": [
       "Telefonu on yıl bir duvarın içindeydi",
@@ -117,7 +115,6 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "soon": "Bald bei Google Play und im App Store",
     "phones": "Vier Handys",
     "free": "Komplett kostenlos",
-    "first": "Erstes Kapitel kostenlos",
     "board": "So findest du es heraus",
     "privacy": "Datenschutz (Englisch)",
     "scanner": "Du suchst den Code-Scanner von Zelsis?",
@@ -144,7 +141,7 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
         "text": "Ein Fahrgast hat es auf deiner Rückbank vergessen. Nachts ging er in leere Gebäude und nahm die Stille auf."
       }
     ],
-    "price": "Kelseys Geschichte ist komplett kostenlos. Bei allen anderen ist das erste Kapitel kostenlos, den Rest kaufst du einmal und behältst ihn. Keine Werbung, kein Konto, spielbar ohne Internet.",
+    "price": "Alle vier Geschichten sind komplett kostenlos. Ab und zu läuft nach einem Kapitel eine kurze Werbung. Kein Konto, spielbar ohne Internet.",
     "content": "Die Geschichten handeln von Tod, Stalking und Gewalt. Blutige Bilder gibt es nicht.",
     "captions": [
       "Ihr Handy steckte zehn Jahre in einer Wand",
@@ -165,7 +162,6 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "soon": "Muy pronto en Google Play y el App Store",
     "phones": "Cuatro teléfonos",
     "free": "Gratis de principio a fin",
-    "first": "Primer capítulo gratis",
     "board": "Cómo lo averiguas",
     "privacy": "Privacidad (en inglés)",
     "scanner": "¿Buscas el escáner de código de Zelsis?",
@@ -192,7 +188,7 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
         "text": "Un pasajero lo dejó en tu asiento de atrás. De noche entraba en edificios vacíos y grababa el silencio."
       }
     ],
-    "price": "La historia de Kelsey es gratis de principio a fin. Las demás tienen el primer capítulo gratis, y el resto se compra una sola vez y es tuyo para siempre. Sin anuncios, sin cuenta y sin necesidad de conexión.",
+    "price": "Las cuatro historias son gratis de principio a fin. De vez en cuando aparece un anuncio corto al terminar un capítulo. Sin cuenta y sin necesidad de conexión.",
     "content": "Las historias tratan de muerte, acoso y violencia. No se muestran imágenes explícitas.",
     "captions": [
       "Su teléfono pasó diez años en una pared",
@@ -213,7 +209,6 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "soon": "Bientôt sur Google Play et l’App Store",
     "phones": "Quatre téléphones",
     "free": "Entièrement gratuit",
-    "first": "Premier chapitre gratuit",
     "board": "Comment tu trouves",
     "privacy": "Confidentialité (en anglais)",
     "scanner": "Tu cherches le scanner de code Zelsis ?",
@@ -240,7 +235,7 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
         "text": "Un passager l’a oublié sur ta banquette arrière. La nuit, il entrait dans des bâtiments vides pour enregistrer le silence."
       }
     ],
-    "price": "L’histoire de Kelsey est entièrement gratuite. Pour les autres, le premier chapitre est gratuit et la suite s’achète une seule fois, pour toujours. Pas de publicité, pas de compte, et on peut jouer sans connexion.",
+    "price": "Les quatre histoires sont entièrement gratuites. De temps en temps, une courte publicité passe à la fin d’un chapitre. Pas de compte, et on peut jouer sans connexion.",
     "content": "Les histoires parlent de mort, de harcèlement et de violence. Aucune image sanglante.",
     "captions": [
       "Son téléphone a passé dix ans dans un mur",
@@ -261,7 +256,6 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "soon": "Em breve no Google Play e na App Store",
     "phones": "Quatro celulares",
     "free": "Grátis do começo ao fim",
-    "first": "Primeiro capítulo grátis",
     "board": "Como você descobre",
     "privacy": "Privacidade (em inglês)",
     "scanner": "Procurando o scanner de código da Zelsis?",
@@ -288,7 +282,7 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
         "text": "Um passageiro esqueceu no seu banco de trás. À noite ele entrava em prédios vazios e gravava o silêncio."
       }
     ],
-    "price": "A história de Kelsey é grátis do começo ao fim. As outras têm o primeiro capítulo grátis, e o resto é uma compra única que fica com você para sempre. Sem anúncios, sem conta, e dá para jogar sem internet.",
+    "price": "As quatro histórias são grátis do começo ao fim. De vez em quando, um anúncio curto aparece no fim de um capítulo. Sem conta, e dá para jogar sem internet.",
     "content": "As histórias falam de morte, perseguição e violência. Não há imagens explícitas.",
     "captions": [
       "O celular dela passou dez anos numa parede",
