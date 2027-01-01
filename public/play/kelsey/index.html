@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kelsey’nin Telefonu</title><link rel="stylesheet" href="stil.css"></head>
+<body><div id="t"><div id="e"></div><div id="ser" role="status"></div></div>
+<script>/* dil: once oyuncunun secimi, sonra telefonun dili, yoksa Ingilizce */
+window.D_=(()=>{const L=['tr','en','de','es','fr','pt'];let d=new URLSearchParams(location.search).get('d');try{d=d||localStorage.dil}catch{}for(const x of[d,...(navigator.languages||[navigator.language])]){const k=(x||'').slice(0,2).toLowerCase();if(L.includes(k))return k}return'en'})();
+document.documentElement.lang=D_;document.title={'tr': 'Kelsey’nin Telefonu', 'en': 'Kelsey’s Phone', 'de': 'Kelseys Handy', 'es': 'El teléfono de Kelsey', 'fr': 'Le téléphone de Kelsey', 'pt': 'O Celular da Kelsey'}[D_];for(const f of ['motor','pano','hikaye'])document.write('<script src="'+(D_=='tr'?'':D_+'/')+f+'.js"><\/script>')</script></body></html>

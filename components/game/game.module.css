@@ -1,0 +1,53 @@
+.page { background: #070606; color: #d8d0c2; }
+.display { font-family: var(--font-game-display), Georgia, serif; font-weight: 400; letter-spacing: -0.015em; color: #f6efe2; }
+.hand { font-family: var(--font-game-hand), cursive; font-weight: 600; }
+
+/* Film grain over every scene. Hides the upscaling of the renders on wide screens. */
+.grain::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.16; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Hero: the house drifts closer, and the lit window goes out for a moment */
+.drift { animation: drift 40s ease-out both; }
+.blackout { animation: blackout 11s linear infinite; }
+@keyframes drift { from { transform: scale(1.02); } to { transform: scale(1.14); } }
+@keyframes blackout { 0%, 61%, 63.5%, 65%, 100% { opacity: 0; } 62%, 64.2% { opacity: 0.72; } }
+
+.phone { border: 1px solid #3a4147; border-radius: 2.6rem; background: #05080b; box-shadow: 0 0 0 7px #0c0f12, 0 40px 90px #000, 0 0 120px #6fa3c81f; }
+.buzz { animation: buzz 7s linear infinite; }
+.msg { animation: arrive 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+@keyframes arrive { from { opacity: 0; transform: translateY(18px) scale(0.96); } }
+@keyframes buzz {
+  0%, 30%, 36%, 100% { transform: rotate(3deg); }
+  31%, 33%, 35% { transform: rotate(2.2deg) translateX(-3px); }
+  32%, 34% { transform: rotate(3.8deg) translateX(3px); }
+}
+
+/* Scenes stack like photos: each one slides over the last. The second picture fades in once you are looking. */
+.scene { position: sticky; top: 0; height: 100svh; min-height: 34rem; overflow: hidden; background: #070606; }
+.after { opacity: 0; transition: opacity 1.6s ease-in; }
+.seen .after { opacity: 1; transition-delay: 1.5s; }
+.fade { background: linear-gradient(0deg, #070606 12%, #070606cc 34%, transparent 66%); }
+
+.paper { background: #e9dfc8; color: #2b2118; box-shadow: 0 12px 26px #000a; }
+.photo { background: #efe9dc; padding: 0.6rem 0.6rem 2rem; box-shadow: 0 14px 30px #000b; }
+.pin::before { content: ''; position: absolute; top: -0.45rem; left: 50%; width: 1rem; height: 1rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ff8a75, #a51f13 60%); box-shadow: 2px 4px 5px #0009; }
+
+.play { background: #f3b63f; color: #1a1206; transition: background 0.15s; }
+.play:hover { background: #ffd27a; }
+.play:focus-visible, .phone:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+.dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; background: transparent; }
+.dialog::backdrop { background: #030303f2; }
+
+@media (min-width: 1024px) {
+  .fade { background: linear-gradient(90deg, #070606 0%, #07060699 26%, transparent 62%); }
+  .flip .fade { background: linear-gradient(270deg, #070606 0%, #07060699 26%, transparent 62%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drift, .blackout, .buzz, .msg { animation: none; }
+  .blackout { opacity: 0; }
+  .buzz { transform: rotate(3deg); }
+  .after { transition: none; }
+}
