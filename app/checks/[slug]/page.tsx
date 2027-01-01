@@ -24,7 +24,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] font-sans px-4 sm:px-6 py-10 sm:py-14">
       <div className="max-w-4xl mx-auto">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
+        <Link href="/scanner" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
           Back to Home
         </Link>
         <p className="mt-8 text-xs uppercase tracking-widest text-emerald-400">What Zelsis checks · {c.name}</p>
@@ -68,7 +68,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         )}
 
         <div className="mt-12 flex flex-wrap gap-3">
-          <Link href="/#pricing" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">Scan a repository</Link>
+          <Link href="/scanner#pricing" className="inline-flex items-center min-h-11 px-5 rounded-lg bg-emerald-500 text-black text-sm font-semibold hover:bg-emerald-400">Scan a repository</Link>
           {c.slug === 'looks-unfinished' && (
             <Link href="/site-check" className="inline-flex items-center min-h-11 px-5 rounded-lg border border-white/15 text-sm text-zinc-200 hover:border-white/30">Check a live page for free</Link>
           )}

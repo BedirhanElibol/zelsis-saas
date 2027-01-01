@@ -4,7 +4,7 @@ Zelsis checks your pull requests for bugs your users would notice: a customer ch
 
 It is rule-based. Every finding comes from a written rule with a test, and no AI model reads your code. Only rules proven from the code can fail a check; everything else is a note you can read and ignore.
 
-Try it without an account: paste a public repository at [zelsis.com](https://zelsis.com).
+Try it without an account: paste a public repository at [zelsis.com/scanner](https://zelsis.com/scanner).
 
 ## Add it to a repository in one step
 

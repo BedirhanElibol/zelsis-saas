@@ -31,7 +31,7 @@ export function DocsSidebar() {
     <aside className="w-full md:w-64 shrink-0 flex flex-col gap-4">
       {/* Brand header */}
       <div className="flex items-center justify-between pb-4 border-b border-white/10">
-        <Link href="/" className="flex items-center group">
+        <Link href="/scanner" className="flex items-center group">
           <ZelsisLogo size="sm" />
         </Link>
         <Link

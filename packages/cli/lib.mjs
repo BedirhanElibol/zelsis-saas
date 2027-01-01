@@ -99,7 +99,7 @@ export const MISSING_KEY_HELP = `ZELSIS_API_KEY is not set. The check needs a fr
   bash / zsh:                export ZELSIS_API_KEY=your-key
 After the permanent setting, open a new terminal.
 
-No account yet? Paste a public repository at https://zelsis.com to see a result first.`;
+No account yet? Paste a public repository at https://zelsis.com/scanner to see a result first.`;
 
 /** Shown under a terminal report, never in CI, JSON, SARIF or MCP output. */
 export const PR_GATE_HINT = 'Run this check on every pull request: https://zelsis.com/docs/ci-gate';

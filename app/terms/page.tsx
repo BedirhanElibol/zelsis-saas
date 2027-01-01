@@ -14,7 +14,7 @@ export default function TermsPage() {
       <div className="max-w-3xl mx-auto flex flex-col gap-8">
         <div className="flex items-center justify-between">
           <Link
-            href="/"
+            href="/scanner"
             className="inline-flex items-center gap-2 text-xs font-mono text-[#888888] hover:text-[#FFFFFF] transition-colors"
           >
             <span>Back to Home</span>

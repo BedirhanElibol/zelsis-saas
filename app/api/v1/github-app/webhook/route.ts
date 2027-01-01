@@ -336,7 +336,7 @@ export function scanFooter(ms: number, files: number, findings: any[]): string {
   const seconds = ms < 1000 ? '<1' : (ms / 1000).toFixed(1);
   const critical = findings.filter(f => f.severity === 'CRITICAL').length;
   const verdict = critical === 0 ? 'no critical issues in this change' : `${critical} critical issue${critical === 1 ? '' : 's'} in this change`;
-  return `<sub>⚡ Scanned ${files} files in ${seconds}s by [Zelsis](https://zelsis.com): ${verdict}.</sub>`;
+  return `<sub>⚡ Scanned ${files} files in ${seconds}s by [Zelsis](https://zelsis.com/scanner): ${verdict}.</sub>`;
 }
 
 function issueRow(f: any): string {

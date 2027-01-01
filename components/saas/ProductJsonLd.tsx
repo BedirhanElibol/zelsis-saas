@@ -8,14 +8,14 @@ const data = {
       '@type': 'Organization',
       '@id': `${SITE}/#organization`,
       name: 'Zelsis',
-      url: SITE,
+      url: `${SITE}/scanner`,
       sameAs: ['https://x.com/zelsisapp'],
     },
     {
       '@type': 'SoftwareApplication',
       '@id': `${SITE}/#product`,
       name: 'Zelsis',
-      url: SITE,
+      url: `${SITE}/scanner`,
       applicationCategory: 'DeveloperApplication',
       operatingSystem: 'Web',
       description:

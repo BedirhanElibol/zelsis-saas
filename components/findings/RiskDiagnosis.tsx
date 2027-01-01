@@ -33,7 +33,7 @@ export function RiskDiagnosis({ findings }: { findings: Finding[] }) {
         </span>
       </div>
       {locked > 0 && (
-        <a href="/#pricing" className="inline-flex items-center gap-1.5 shrink-0 px-2.5 py-1 rounded-md bg-emerald-500 text-black font-bold hover:bg-emerald-400">
+        <a href="/scanner#pricing" className="inline-flex items-center gap-1.5 shrink-0 px-2.5 py-1 rounded-md bg-emerald-500 text-black font-bold hover:bg-emerald-400">
           See where the other {locked} are
         </a>
       )}

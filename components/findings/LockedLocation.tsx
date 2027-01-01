@@ -8,7 +8,7 @@ export function LockedLocation({ folder, className = '' }: { folder: string; cla
       <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded border border-amber-500/30 bg-amber-500/10 text-amber-300 text-[10px] font-bold uppercase tracking-wide">
         File and line on Pro
       </span>
-      <a href="/#pricing" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 text-[11px]">
+      <a href="/scanner#pricing" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 text-[11px]">
         Upgrade
       </a>
     </span>

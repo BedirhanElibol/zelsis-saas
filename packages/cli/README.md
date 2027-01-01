@@ -1,6 +1,6 @@
 # zelsis
 
-Check your code with [Zelsis](https://zelsis.com) from the terminal or from an AI coding agent, before you push.
+Check your code with [Zelsis](https://zelsis.com/scanner) from the terminal or from an AI coding agent, before you push.
 
 Create an API key at [zelsis.com/dashboard](https://zelsis.com/dashboard) under Settings & API Keys, then set it and run a check:
 

@@ -14,7 +14,7 @@ export default function DoNotSellPage() {
       <div className="max-w-3xl mx-auto flex flex-col gap-8">
         <div className="flex items-center justify-between">
           <Link
-            href="/"
+            href="/scanner"
             className="inline-flex items-center gap-2 text-xs font-mono text-[#888888] hover:text-[#FFFFFF] transition-colors focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:outline-none rounded"
           >
             <span>Back to Home</span>

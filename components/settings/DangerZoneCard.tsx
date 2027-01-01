@@ -107,7 +107,7 @@ export const DangerZoneCard: React.FC<DangerZoneCardProps> = ({
       setPurgeSuccess(true);
       setTimeout(() => {
         setIsDeleteModalOpen(false);
-        router.push('/');
+        router.push('/scanner');
       }, 1500);
     } catch (err) {
       console.error('[GDPR Erasure] Error executing cascade deletion:', err);

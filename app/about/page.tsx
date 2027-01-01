@@ -15,7 +15,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] px-4 py-12 sm:py-16 font-sans">
       <div className="max-w-3xl mx-auto">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors">
+        <Link href="/scanner" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors">
           Back to Home
         </Link>
         <h1 className="text-3xl sm:text-4xl font-bold text-white mt-8">About Zelsis</h1>
@@ -49,7 +49,7 @@ export default function AboutPage() {
             We scan pinned open-source projects: apps that are vulnerable on purpose, to measure what we catch, and maintained
             production apps, to measure noise. The numbers are published as they come out, including the flaws we miss and the clean
             projects where a finding blocks the check. Anyone can rerun them. See the{' '}
-            <Link href="/#benchmark" className={LINK}>
+            <Link href="/scanner#benchmark" className={LINK}>
               benchmark
             </Link>
             .

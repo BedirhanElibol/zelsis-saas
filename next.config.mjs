@@ -28,8 +28,13 @@ const nextConfig = {
     return config;
   },
   async redirects() {
-    // The plans live on the home page; /pricing is the first address people type
-    return [{ source: '/pricing', destination: '/#pricing', permanent: false }];
+    return [
+      // The plans live on the scanner page; /pricing is the first address people type
+      { source: '/pricing', destination: '/scanner#pricing', permanent: false },
+      { source: '/en', destination: '/', permanent: false },
+      // Badges, reports and posts shared while the scanner was the home page carry ?ref=
+      { source: '/', has: [{ type: 'query', key: 'ref' }], destination: '/scanner', permanent: false },
+    ];
   },
   async headers() {
     return [

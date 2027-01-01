@@ -13,7 +13,7 @@ export default function SiteCheckPage() {
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-[#EDEDED] font-sans px-4 sm:px-6 py-10 sm:py-14">
       <div className="max-w-3xl mx-auto">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
+        <Link href="/scanner" className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors min-h-[24px]">
           Back to Home
         </Link>
         <p className="mt-8 text-xs uppercase tracking-widest text-emerald-400">Free site check · no account</p>

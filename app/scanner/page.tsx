@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { SmoothScroll } from '@/components/SmoothScroll';
 import { Navbar } from '@/components/Navbar';
 import { SaasHero } from '@/components/saas/SaasHero';
@@ -18,11 +19,15 @@ import { FinalCta } from '@/components/saas/FinalCta';
 import { Footer } from '@/components/Footer';
 import { ProductJsonLd } from '@/components/saas/ProductJsonLd';
 
+const title = 'Release Checks for Web, Mobile and SaaS Apps';
+
+export const metadata: Metadata = { title, alternates: { canonical: '/scanner' } };
+
 // Approved testimonials are read at most once an hour; the page itself stays static.
 export const revalidate = 3600;
 
 // Server Component: the sections are client islands, so the page shell and copy ship as HTML.
-export default function Home() {
+export default function ScannerHome() {
   return (
     <SmoothScroll>
       <div className="bg-[#0A0A0A] text-[#EDEDED] min-h-full font-sans selection:bg-white selection:text-black">

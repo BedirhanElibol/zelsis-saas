@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { getConfiguredAppUrl } from '@/lib/app-url';
+import { GAME_LANGS, gamePath } from '@/data/game-copy';
 import { RULE_PAGES } from '@/data/rule-pages';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -18,8 +19,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority: 1.0,
     },
+    ...GAME_LANGS.filter((lang) => lang !== 'en').map((lang) => ({
+      url: `${baseUrl}${gamePath(lang)}`,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    })),
     {
-      url: `${baseUrl}/landing`,
+      url: `${baseUrl}/privacy/game`,
+      changeFrequency: 'monthly',
+      priority: 0.3,
+    },
+    {
+      url: `${baseUrl}/scanner`,
       changeFrequency: 'weekly',
       priority: 0.9,
     },

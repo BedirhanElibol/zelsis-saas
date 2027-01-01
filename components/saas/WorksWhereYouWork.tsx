@@ -34,7 +34,7 @@ const PLACES: Place[] = [
   {
     title: 'Jira',
     body: 'Open a Jira issue from any finding in one click, with the location, severity and fix filled in.',
-    href: '/#pricing',
+    href: '/scanner#pricing',
     linkLabel: 'See plans',
     note: 'Pro and Team',
   },
