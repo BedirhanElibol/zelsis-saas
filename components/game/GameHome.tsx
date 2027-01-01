@@ -91,7 +91,7 @@ export function GameHome({ lang }: { lang: GameLang }) {
                 <div className={`relative z-10 flex h-full flex-col justify-end px-6 pb-14 lg:justify-center lg:px-14 lg:pb-0 ${flip ? 'lg:ml-auto lg:w-[46%]' : 'lg:w-[46%]'}`}>
                   <h2 className={`w-fit -rotate-3 bg-[#e9dfc8] px-4 pt-0.5 pb-1 text-3xl text-[#2b2118] ${s.hand}`}>{p.name}</h2>
                   <p className={`mt-6 text-[clamp(1.75rem,3.4vw,3.4rem)] leading-[1.12] text-pretty ${s.display}`}>{p.text}</p>
-                  <p className="mt-6 text-lg text-[#f3b63f]">{i === 0 ? c.free : c.first}</p>
+                  <p className="mt-6 text-lg text-[#f3b63f]">{c.free}</p>
                 </div>
               </Scene>
             );
