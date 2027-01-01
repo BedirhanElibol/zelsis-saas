@@ -1,18 +1,23 @@
+import type { GameLang } from './game-paths';
+
+export { GAME_LANGS, gamePath, type GameLang } from './game-paths';
+
 // Copy of the game pages in the six languages the game ships in. The store listings use the same texts.
 export type GameCopy = {
+  play: string; close: string; owner: string; unread: string; lock: string[];
   name: string; soon: string; phones: string; free: string; first: string; board: string; privacy: string;
-  scanner: string; langs: string; title: string; headline: string; intro: string; how: string; narrator: string;
+  scanner: string; langs: string; title: string; headline: string; how: string; narrator: string;
   phoneList: { name: string; text: string }[]; price: string; content: string; captions: string[];
 };
-
-export const GAME_LANGS = ['en', 'tr', 'de', 'es', 'fr', 'pt'] as const;
-export type GameLang = (typeof GAME_LANGS)[number];
-
-export const gamePath = (lang: GameLang): string => (lang === 'en' ? '/' : `/${lang}`);
 
 export const GAME_COPY: Record<GameLang, GameCopy> = {
   "en": {
     "name": "English",
+    "play": "Turn it on and play here",
+    "close": "Put it down",
+    "owner": "Kelsey’s phone",
+    "unread": "2 unread messages",
+    "lock": ["Mom", "Kelsey are you asleep", "Honey please pick up"],
     "soon": "Coming soon to Google Play and the App Store",
     "phones": "Four phones",
     "free": "Free from start to finish",
@@ -21,9 +26,8 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "privacy": "Privacy policy",
     "scanner": "Looking for the Zelsis code scanner?",
     "langs": "Language",
-    "title": "Zelsis: a mystery game inside a dead woman’s phone",
-    "headline": "A dead woman’s phone. You are alone with it. Work out what happened to her.",
-    "intro": "You have a phone that belonged to someone who died or disappeared. Nobody is going to explain anything to you. Read the messages, look through the photos, play the voice recordings, and work out what happened.",
+    "title": "Zelsis: a mystery game inside a stranger’s phone",
+    "headline": "This phone isn’t yours. Find out what happened to its owner.",
     "how": "Pin what you find to a board and decide which pieces belong together. Some nights you will have to hold your breath behind a car, or cross a corridor only while the machines are loud. There are no codes to crack and nothing to type. If you get lost, you can ask for a hint. Otherwise the game leaves you alone.",
     "narrator": "A narrator reads the story, with subtitles. Play with headphones if you can.",
     "phoneList": [
@@ -57,6 +61,11 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
   },
   "tr": {
     "name": "Türkçe",
+    "play": "Telefonu aç, burada oyna",
+    "close": "Telefonu bırak",
+    "owner": "Kelsey’nin telefonu",
+    "unread": "2 okunmamış mesaj",
+    "lock": ["Annem", "Kelsey uyuyor musun", "Kızım aç şu telefonu"],
     "soon": "Yakında Google Play ve App Store’da",
     "phones": "Dört telefon",
     "free": "Baştan sona ücretsiz",
@@ -65,9 +74,8 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "privacy": "Gizlilik politikası",
     "scanner": "Zelsis kod tarayıcısını mı arıyorsun?",
     "langs": "Dil",
-    "title": "Zelsis: ölen birinin telefonunda geçen gizem oyunu",
-    "headline": "Ölen birinin telefonu elinde ve yalnızsın. Başına ne geldiğini bul.",
-    "intro": "Elinde ölen ya da kaybolan birinin telefonu var. Kimse sana bir şey anlatmayacak. Mesajları oku, fotoğraflara bak, ses kayıtlarını dinle ve ne olduğunu kendin bul.",
+    "title": "Zelsis: başkasının telefonunda geçen gizem oyunu",
+    "headline": "Bu telefon senin değil. Sahibine ne olduğunu bul.",
     "how": "Bulduklarını panoya as, hangisinin hangisine bağlandığına sen karar ver. Bazı geceler bir arabanın arkasında nefesini tutacak, bir koridoru yalnızca makineler çalışırken geçeceksin. Kırılacak şifre, yazılacak cevap yok. Takılırsan ipucu isteyebilirsin. İstemezsen oyun sana karışmaz.",
     "narrator": "Hikâyeyi bir anlatıcı okur, altyazısı da var. Mümkünse kulaklıkla oyna.",
     "phoneList": [
@@ -101,6 +109,11 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
   },
   "de": {
     "name": "Deutsch",
+    "play": "Einschalten und hier spielen",
+    "close": "Weglegen",
+    "owner": "Kelseys Handy",
+    "unread": "2 ungelesene Nachrichten",
+    "lock": ["Mama", "Kelsey schläfst du", "Kind geh bitte ran"],
     "soon": "Bald bei Google Play und im App Store",
     "phones": "Vier Handys",
     "free": "Komplett kostenlos",
@@ -109,9 +122,8 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "privacy": "Datenschutz (Englisch)",
     "scanner": "Du suchst den Code-Scanner von Zelsis?",
     "langs": "Sprache",
-    "title": "Zelsis: ein Krimispiel im Handy einer Toten",
-    "headline": "Das Handy einer Toten, und du bist allein damit. Finde heraus, was geschah.",
-    "intro": "Du hast das Handy von jemandem, der gestorben oder verschwunden ist. Niemand wird dir etwas erklären. Lies die Nachrichten, sieh dir die Fotos an, hör die Aufnahmen und finde heraus, was passiert ist.",
+    "title": "Zelsis: ein Krimispiel in einem fremden Handy",
+    "headline": "Das ist nicht dein Handy. Finde heraus, was mit der Besitzerin geschah.",
     "how": "Häng deine Funde an eine Pinnwand und entscheide, was zusammengehört. In manchen Nächten hältst du hinter einem Auto den Atem an oder gehst nur durch einen Flur, solange die Maschinen laut sind. Du musst keine Codes knacken und nichts eintippen. Wenn du nicht weiterkommst, kannst du um einen Hinweis bitten. Sonst lässt dich das Spiel in Ruhe.",
     "narrator": "Ein Erzähler liest die Geschichte vor, mit Untertiteln. Spiel am besten mit Kopfhörern.",
     "phoneList": [
@@ -145,6 +157,11 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
   },
   "es": {
     "name": "Español",
+    "play": "Enciéndelo y juega aquí",
+    "close": "Dejar el teléfono",
+    "owner": "El teléfono de Kelsey",
+    "unread": "2 mensajes sin leer",
+    "lock": ["Mamá", "Kelsey estás dormida", "Hija contesta por favor"],
     "soon": "Muy pronto en Google Play y el App Store",
     "phones": "Cuatro teléfonos",
     "free": "Gratis de principio a fin",
@@ -153,9 +170,8 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "privacy": "Privacidad (en inglés)",
     "scanner": "¿Buscas el escáner de código de Zelsis?",
     "langs": "Idioma",
-    "title": "Zelsis: un juego de misterio en el teléfono de una muerta",
-    "headline": "Tienes el teléfono de una mujer muerta y estás a solas. Averigua qué pasó.",
-    "intro": "Tienes el teléfono de alguien que murió o desapareció. Nadie va a explicarte nada. Lee los mensajes, mira las fotos, escucha las grabaciones y averigua qué pasó.",
+    "title": "Zelsis: un juego de misterio en un teléfono ajeno",
+    "headline": "Este teléfono no es tuyo. Averigua qué le pasó a su dueña.",
     "how": "Cuelga en un tablón lo que encuentres y decide qué piezas van juntas. Algunas noches tendrás que aguantar la respiración detrás de un coche o cruzar un pasillo solo mientras suenan las máquinas. No hay códigos que descifrar ni nada que escribir. Si te pierdes, puedes pedir una pista. Si no, el juego te deja en paz.",
     "narrator": "Un narrador lee la historia, con subtítulos. Mejor con auriculares.",
     "phoneList": [
@@ -189,6 +205,11 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
   },
   "fr": {
     "name": "Français",
+    "play": "Allume-le et joue ici",
+    "close": "Poser le téléphone",
+    "owner": "Le téléphone de Kelsey",
+    "unread": "2 messages non lus",
+    "lock": ["Maman", "Kelsey tu dors", "Ma fille réponds s’il te plaît"],
     "soon": "Bientôt sur Google Play et l’App Store",
     "phones": "Quatre téléphones",
     "free": "Entièrement gratuit",
@@ -197,9 +218,8 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "privacy": "Confidentialité (en anglais)",
     "scanner": "Tu cherches le scanner de code Zelsis ?",
     "langs": "Langue",
-    "title": "Zelsis : un jeu de mystère dans le téléphone d’une morte",
-    "headline": "Le téléphone d’une morte, et personne avec toi. Trouve ce qui lui est arrivé.",
-    "intro": "Tu as entre les mains le téléphone de quelqu’un qui est mort ou qui a disparu. Personne ne va t’expliquer quoi que ce soit. Lis les messages, regarde les photos, écoute les enregistrements et trouve ce qui s’est passé.",
+    "title": "Zelsis : un jeu d’enquête dans le téléphone d’une inconnue",
+    "headline": "Ce téléphone n’est pas à toi. Trouve ce qui est arrivé à sa propriétaire.",
     "how": "Accroche ce que tu trouves à un tableau et décide ce qui va ensemble. Certaines nuits, il faudra retenir ton souffle derrière une voiture, ou traverser un couloir seulement quand les machines font du bruit. Aucun code à casser, rien à taper. Si tu es perdu, tu peux demander un indice. Sinon, le jeu te laisse tranquille.",
     "narrator": "Un narrateur lit l’histoire, avec des sous-titres. Joue avec un casque si tu peux.",
     "phoneList": [
@@ -233,6 +253,11 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
   },
   "pt": {
     "name": "Português",
+    "play": "Ligue e jogue aqui",
+    "close": "Largar o celular",
+    "owner": "Celular da Kelsey",
+    "unread": "2 mensagens não lidas",
+    "lock": ["Mãe", "Kelsey você está dormindo", "Filha atende esse celular"],
     "soon": "Em breve no Google Play e na App Store",
     "phones": "Quatro celulares",
     "free": "Grátis do começo ao fim",
@@ -241,9 +266,8 @@ export const GAME_COPY: Record<GameLang, GameCopy> = {
     "privacy": "Privacidade (em inglês)",
     "scanner": "Procurando o scanner de código da Zelsis?",
     "langs": "Idioma",
-    "title": "Zelsis: um jogo de mistério no celular de uma mulher morta",
-    "headline": "O celular de uma mulher morta, e você sozinho com ele. Descubra o que houve.",
-    "intro": "Você está com o celular de alguém que morreu ou desapareceu. Ninguém vai te explicar nada. Leia as mensagens, olhe as fotos, ouça as gravações e descubra o que aconteceu.",
+    "title": "Zelsis: um jogo de mistério no celular de outra pessoa",
+    "headline": "Este celular não é seu. Descubra o que houve com a dona.",
     "how": "Prenda no quadro o que encontrar e decida o que combina com o quê. Em algumas noites você vai prender a respiração atrás de um carro, ou atravessar um corredor só enquanto as máquinas fazem barulho. Não há códigos para quebrar nem nada para digitar. Se você se perder, pode pedir uma dica. Senão, o jogo deixa você em paz.",
     "narrator": "Um narrador lê a história, com legendas. Jogue com fones, se puder.",
     "phoneList": [

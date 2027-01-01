@@ -2,7 +2,9 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { X } from 'lucide-react';
+import { GAME_LANGS, gamePath } from '@/data/game-paths';
 import { updateConsentMode } from '@/components/analytics/AnalyticsScripts';
 
 export function reopenConsent() {
@@ -18,6 +20,7 @@ export function cookiePreferences(): string {
 
 export const CookieBanner: React.FC = () => {
   const [showBanner, setShowBanner] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const consent = localStorage.getItem('zelsis_cookie_consent') || localStorage.getItem('shipguard_cookie_consent');
@@ -49,7 +52,8 @@ export const CookieBanner: React.FC = () => {
     setShowBanner(false);
   };
 
-  if (!showBanner) return null;
+  // The game pages set no cookies, and consent stays denied until someone answers the banner elsewhere
+  if (!showBanner || GAME_LANGS.some((lang) => gamePath(lang) === pathname)) return null;
 
   return (
     <div className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-50 transition-all duration-300">
